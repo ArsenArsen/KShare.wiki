@@ -10,7 +10,7 @@ Copies your image to clipboard. Simpler? 😄
 
 ## Custom uploaders
 Custom uploaders can be added, and are made with JSON, and follow this template:
-```json
+```
 {
  "name": "", // String, required
  "desc": "", // String, optional
