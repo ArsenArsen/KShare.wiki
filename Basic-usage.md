@@ -27,4 +27,5 @@ Fullscreen capture takes a snapshot of the entire screen and skips the editor pa
 
 ## Crop Editor
 Crop Editor is a window you can use to select the area of the screen to upload. It consists of a grey overlay and a resizable rectangle. The rectangle is resized by holding the mouse buttons. When you let go of the button, a new selection will start replacing the old one. On the first press the same thing happens.
-Press `Escape` to cancel, and `Return`, or `Enter` to submit.
+Press `Escape` to cancel, and `Return`, or `Enter` to submit.  
+Oh. And you can draw with right click.
