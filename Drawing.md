@@ -1,5 +1,5 @@
 # Drawing
-![](https://i.arsenarsen.com/8the5sl8pe.png)
+![](https://i.arsenarsen.com/8the5sl8pe.png)  
 On-screen drawing is pretty simple. Right click in the crop editor to show a pen selection tool. When you click on a pen it will stay selected until you press `Reset`.
 
 ## Available pens:
