@@ -1,0 +1,15 @@
+# Drawing
+![](https://i.arsenarsen.com/8the5sl8pe.png)
+On-screen drawing is pretty simple. Right click in the crop editor to show a pen selection tool. When you click on a pen it will stay selected until you press `Reset`.
+
+## Available pens:
+### Dot
+Draws dots as you move your mouse
+### Path
+Makes a path where your mouse went.
+### Blur
+Allows you to set a rectangle to blur out. You'll get a settings popup upon selecting this pen.
+### Straight line
+A line between where you start and end dragging
+### Reset
+Allows you to choose a region to cut for the final result.
