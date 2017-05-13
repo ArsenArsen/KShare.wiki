@@ -9,8 +9,8 @@ Uploads your image to imgur. Simple? 😄
 Copies your image to clipboard. Simpler? 😄
 
 ## Custom uploaders
-Placed into `CONFIG PATH/KShare/uploaders`
-Eg: `$HOME/.config/KShare/uploaders`
+Placed into `CONFIG PATH/KShare/uploaders`  
+Eg: `$HOME/.config/KShare/uploaders`  
 Custom uploaders can be added, and are made with JSON, and follow this template:
 ```
 {
