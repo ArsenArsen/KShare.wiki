@@ -11,6 +11,7 @@ Copies your image to clipboard. Simpler? 😄
 ## Custom uploaders
 Placed into `CONFIG PATH/KShare/uploaders`  
 Eg: `$HOME/.config/KShare/uploaders`  
+All uploaders have to be `.uploader` files!  
 Custom uploaders can be added, and are made with JSON, and follow this template:
 ```
 {
