@@ -2,17 +2,14 @@
 When you start the app (with no arguments, discussed later) a window is popped up, and a tray icon is made.
 
 ## The window
-![](https://i.arsenarsen.com/wnwo1jcf5s.png)
+![](http://i.imgur.com/QOebwEM.png)
 
-The main window is a settings window too. It consists of two seperated areas. One for hotkeys, other for, well, everything else. Each one of these options are explained in a different page.
+The main window is a log window with a settings button.
 
-The menu bar has a `File` menu. It has two options, `Quit`:  
-![No need to press it :^)](https://i.arsenarsen.com/5dxn05yjdh.png)
-and `About`, which contains licensing information:
+The menu bar has a `File` menu. It has two options, `Quit`, which exits ~~no need to press it :^)~~, and `About`, which contains licensing information:  
 ![](http://i.imgur.com/4fVJb1w.png)
 
 There is a second menu, namely `Screenshot`. It has two options, area, and fullscreen capture. See below.  
-![](https://i.arsenarsen.com/mzint9j8dz.png)
 
 The third, `Utility`, menu has the color picker in it.
 
